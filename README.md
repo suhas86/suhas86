@@ -4,6 +4,7 @@ I’m a frontend engineer working on React and TypeScript applications. I lead a
 
 ## Code and writing
 
+- [Using GitHub Copilot on a legacy-to-React migration](https://levelup.gitconnected.com/github-copilot-how-it-started-how-it-went-what-challenges-im-facing-a4f74295a8ac) — how our team used agents to check that the new React UI matched legacy behavior and adjusted the workflow as usage costs rose.
 - [Migrating from Redux to Redux Toolkit](https://github.com/suhas86/git-clone-react-redux) — a sample app and article series with branches that show the migration step by step.
 - [React Context with TypeScript](https://github.com/suhas86/react-context-typescript) — an article and companion code comparing class-based Context with hooks.
 
