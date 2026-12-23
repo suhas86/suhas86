@@ -6,3 +6,10 @@ I’m a frontend engineer working on React and TypeScript applications. I lead a
 
 - [Migrating from Redux to Redux Toolkit](https://github.com/suhas86/git-clone-react-redux) — a sample app and article series with branches that show the migration step by step.
 - [React Context with TypeScript](https://github.com/suhas86/react-context-typescript) — an article and companion code comparing class-based Context with hooks.
+
+## Generative AI
+
+I’m pursuing an Executive Diploma in AI/ML and exploring how to build and evaluate retrieval-augmented generation (RAG) systems.
+
+- [RAG Learning Project](https://github.com/suhas86/rag-sample-application) — a hands-on Python project that builds from basic retrieval to hybrid search and reranking, with a local language model and a fictional profile as sample data.
+- I’m also building a private fitness-tracking prototype that uses the OpenAI API to turn workout logs into weekly summaries.
