@@ -12,4 +12,4 @@ I’m a frontend engineer working on React and TypeScript applications. I lead a
 I’m pursuing an Executive Diploma in AI/ML and exploring how to build and evaluate retrieval-augmented generation (RAG) systems.
 
 - [RAG Learning Project](https://github.com/suhas86/rag-sample-application) — a hands-on Python project that builds from basic retrieval to hybrid search and reranking, with a local language model and a fictional profile as sample data.
-- I’m also building a private fitness-tracking prototype that uses the OpenAI API to turn workout logs into weekly summaries.
+- **Fitness-tracking prototype** — a private project in progress that uses the OpenAI API to turn workout logs into weekly summaries.
